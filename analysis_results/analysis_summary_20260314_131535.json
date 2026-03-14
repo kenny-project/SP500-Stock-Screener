@@ -1,0 +1,251 @@
+{
+  "analysis_time": "20260314_131535",
+  "lowest_stocks": [
+    {
+      "Symbol": "VZ",
+      "Company": "Verizon Communications",
+      "Current Price": 40.698405639713734,
+      "52 Week Low": 38.188347640253994,
+      "Distance from Low (%)": 6.572837408691415,
+      "Sector": "Communication Services",
+      "Volume Avg": 1000000
+    },
+    {
+      "Symbol": "KO",
+      "Company": "Coca-Cola Co.",
+      "Current Price": 60.04831570369746,
+      "52 Week Low": 55.71657193920704,
+      "Distance from Low (%)": 7.774605676057801,
+      "Sector": "Consumer Defensive",
+      "Volume Avg": 1000000
+    },
+    {
+      "Symbol": "IBM",
+      "Company": "International Business Machines",
+      "Current Price": 183.2577752872897,
+      "52 Week Low": 169.85463457211435,
+      "Distance from Low (%)": 7.890947897264961,
+      "Sector": "Technology",
+      "Volume Avg": 1000000
+    },
+    {
+      "Symbol": "CSCO",
+      "Company": "Cisco Systems Inc.",
+      "Current Price": 50.38910444169958,
+      "52 Week Low": 46.63247803501486,
+      "Distance from Low (%)": 8.055815528104649,
+      "Sector": "Technology",
+      "Volume Avg": 1000000
+    },
+    {
+      "Symbol": "MCD",
+      "Company": "McDonald's Corp.",
+      "Current Price": 291.66291413373006,
+      "52 Week Low": 269.1650607054105,
+      "Distance from Low (%)": 8.358385508638689,
+      "Sector": "Consumer Cyclical",
+      "Volume Avg": 1000000
+    },
+    {
+      "Symbol": "JNJ",
+      "Company": "Johnson & Johnson",
+      "Current Price": 157.26345197333367,
+      "52 Week Low": 145.1323645018655,
+      "Distance from Low (%)": 8.358636967781388,
+      "Sector": "Healthcare",
+      "Volume Avg": 1000000
+    },
+    {
+      "Symbol": "WMT",
+      "Company": "Walmart Inc.",
+      "Current Price": 174.94205751771435,
+      "52 Week Low": 159.19384692224105,
+      "Distance from Low (%)": 9.89247442658106,
+      "Sector": "Consumer Defensive",
+      "Volume Avg": 1000000
+    },
+    {
+      "Symbol": "T",
+      "Company": "AT&T Inc.",
+      "Current Price": 16.614158084067665,
+      "52 Week Low": 15.089024292295855,
+      "Distance from Low (%)": 10.107570656841682,
+      "Sector": "Communication Services",
+      "Volume Avg": 1000000
+    },
+    {
+      "Symbol": "PFE",
+      "Company": "Pfizer Inc.",
+      "Current Price": 27.78096495070628,
+      "52 Week Low": 25.213808168255753,
+      "Distance from Low (%)": 10.181551177511475,
+      "Sector": "Healthcare",
+      "Volume Avg": 1000000
+    },
+    {
+      "Symbol": "PG",
+      "Company": "Procter & Gamble Co.",
+      "Current Price": 155.54345129873806,
+      "52 Week Low": 141.05090286467492,
+      "Distance from Low (%)": 10.274693844368636,
+      "Sector": "Consumer Defensive",
+      "Volume Avg": 1000000
+    }
+  ],
+  "new_lows": [],
+  "dividend_stocks": [
+    {
+      "Symbol": "T",
+      "Company": "AT&T Inc.",
+      "Current Price": 16.614158084067665,
+      "Dividend Yield (%)": 6.800000000000001,
+      "Sector": "Communication Services",
+      "P/E Ratio": 20.0,
+      "Market Cap (B)": 100.0
+    },
+    {
+      "Symbol": "VZ",
+      "Company": "Verizon Communications",
+      "Current Price": 40.698405639713734,
+      "Dividend Yield (%)": 6.5,
+      "Sector": "Communication Services",
+      "P/E Ratio": 20.0,
+      "Market Cap (B)": 100.0
+    },
+    {
+      "Symbol": "PFE",
+      "Company": "Pfizer Inc.",
+      "Current Price": 27.78096495070628,
+      "Dividend Yield (%)": 6.2,
+      "Sector": "Healthcare",
+      "P/E Ratio": 20.0,
+      "Market Cap (B)": 100.0
+    },
+    {
+      "Symbol": "CVX",
+      "Company": "Chevron Corp.",
+      "Current Price": 157.62924098541546,
+      "Dividend Yield (%)": 4.2,
+      "Sector": "Energy",
+      "P/E Ratio": 20.0,
+      "Market Cap (B)": 100.0
+    },
+    {
+      "Symbol": "IBM",
+      "Company": "International Business Machines",
+      "Current Price": 183.2577752872897,
+      "Dividend Yield (%)": 4.0,
+      "Sector": "Technology",
+      "P/E Ratio": 20.0,
+      "Market Cap (B)": 100.0
+    },
+    {
+      "Symbol": "XOM",
+      "Company": "Exxon Mobil Corp.",
+      "Current Price": 104.69592936822318,
+      "Dividend Yield (%)": 3.6999999999999997,
+      "Sector": "Energy",
+      "P/E Ratio": 20.0,
+      "Market Cap (B)": 100.0
+    },
+    {
+      "Symbol": "CSCO",
+      "Company": "Cisco Systems Inc.",
+      "Current Price": 50.38910444169958,
+      "Dividend Yield (%)": 3.1,
+      "Sector": "Technology",
+      "P/E Ratio": 20.0,
+      "Market Cap (B)": 100.0
+    },
+    {
+      "Symbol": "JNJ",
+      "Company": "Johnson & Johnson",
+      "Current Price": 157.26345197333367,
+      "Dividend Yield (%)": 3.1,
+      "Sector": "Healthcare",
+      "P/E Ratio": 20.0,
+      "Market Cap (B)": 100.0
+    },
+    {
+      "Symbol": "KO",
+      "Company": "Coca-Cola Co.",
+      "Current Price": 60.04831570369746,
+      "Dividend Yield (%)": 3.0,
+      "Sector": "Consumer Defensive",
+      "P/E Ratio": 20.0,
+      "Market Cap (B)": 100.0
+    },
+    {
+      "Symbol": "PG",
+      "Company": "Procter & Gamble Co.",
+      "Current Price": 155.54345129873806,
+      "Dividend Yield (%)": 2.5,
+      "Sector": "Consumer Defensive",
+      "P/E Ratio": 20.0,
+      "Market Cap (B)": 100.0
+    },
+    {
+      "Symbol": "JPM",
+      "Company": "JPMorgan Chase & Co.",
+      "Current Price": 186.60206068763708,
+      "Dividend Yield (%)": 2.4,
+      "Sector": "Financial Services",
+      "P/E Ratio": 20.0,
+      "Market Cap (B)": 100.0
+    },
+    {
+      "Symbol": "HD",
+      "Company": "Home Depot Inc.",
+      "Current Price": 360.12281233868293,
+      "Dividend Yield (%)": 2.4,
+      "Sector": "Consumer Cyclical",
+      "P/E Ratio": 20.0,
+      "Market Cap (B)": 100.0
+    },
+    {
+      "Symbol": "MCD",
+      "Company": "McDonald's Corp.",
+      "Current Price": 291.66291413373006,
+      "Dividend Yield (%)": 2.1999999999999997,
+      "Sector": "Consumer Cyclical",
+      "P/E Ratio": 20.0,
+      "Market Cap (B)": 100.0
+    },
+    {
+      "Symbol": "INTC",
+      "Company": "Intel Corp.",
+      "Current Price": 45.052708748688154,
+      "Dividend Yield (%)": 1.5,
+      "Sector": "Technology",
+      "P/E Ratio": 20.0,
+      "Market Cap (B)": 100.0
+    },
+    {
+      "Symbol": "WMT",
+      "Company": "Walmart Inc.",
+      "Current Price": 174.94205751771435,
+      "Dividend Yield (%)": 1.3,
+      "Sector": "Consumer Defensive",
+      "P/E Ratio": 20.0,
+      "Market Cap (B)": 100.0
+    },
+    {
+      "Symbol": "MSFT",
+      "Company": "Microsoft Corp.",
+      "Current Price": 422.80460633988736,
+      "Dividend Yield (%)": 0.7000000000000001,
+      "Sector": "Technology",
+      "P/E Ratio": 20.0,
+      "Market Cap (B)": 100.0
+    },
+    {
+      "Symbol": "AAPL",
+      "Company": "Apple Inc.",
+      "Current Price": 179.91205236861418,
+      "Dividend Yield (%)": 0.5,
+      "Sector": "Technology",
+      "P/E Ratio": 20.0,
+      "Market Cap (B)": 100.0
+    }
+  ]
+}

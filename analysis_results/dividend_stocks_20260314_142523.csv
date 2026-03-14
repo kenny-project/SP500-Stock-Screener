@@ -1,0 +1,18 @@
+Symbol,Company,Current Price,Dividend Yield (%),Sector,P/E Ratio,Market Cap (B)
+T,AT&T Inc.,17.11810669921123,6.800000000000001,Communication Services,20.0,100.0
+VZ,Verizon Communications,39.62043474027019,6.5,Communication Services,20.0,100.0
+PFE,Pfizer Inc.,27.22029668576462,6.2,Healthcare,20.0,100.0
+CVX,Chevron Corp.,157.65119371303413,4.2,Energy,20.0,100.0
+IBM,International Business Machines,186.09046926460462,4.0,Technology,20.0,100.0
+XOM,Exxon Mobil Corp.,107.24544825228709,3.6999999999999997,Energy,20.0,100.0
+CSCO,Cisco Systems Inc.,49.5006970202024,3.1,Technology,20.0,100.0
+JNJ,Johnson & Johnson,155.1252699075838,3.1,Healthcare,20.0,100.0
+KO,Coca-Cola Co.,61.08577257483762,3.0,Consumer Defensive,20.0,100.0
+PG,Procter & Gamble Co.,154.40724752186657,2.5,Consumer Defensive,20.0,100.0
+JPM,JPMorgan Chase & Co.,184.5855627121384,2.4,Financial Services,20.0,100.0
+HD,Home Depot Inc.,352.1456342162442,2.4,Consumer Cyclical,20.0,100.0
+MCD,McDonald's Corp.,290.5401893395006,2.1999999999999997,Consumer Cyclical,20.0,100.0
+INTC,Intel Corp.,44.898296104334904,1.5,Technology,20.0,100.0
+WMT,Walmart Inc.,176.0803937300538,1.3,Consumer Defensive,20.0,100.0
+MSFT,Microsoft Corp.,418.268522032881,0.7000000000000001,Technology,20.0,100.0
+AAPL,Apple Inc.,178.1149081005099,0.5,Technology,20.0,100.0
